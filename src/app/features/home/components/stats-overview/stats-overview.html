@@ -1,0 +1,60 @@
+<section class="stats-overview">
+
+  <article
+    class="stats-card stats-card--streak"
+    data-testid="streak-card">
+
+    <div class="stats-card__header">
+      <h2>Deine Streak</h2>
+      <span class="stats-card__badge"></span>
+    </div>
+
+    <p
+      class="stats-card__value"
+      data-testid="streak-value">
+      {{ homeData.streak }}
+    </p>
+
+    <p class="stats-card__label">
+      Tage in Folge
+    </p>
+
+    <div class="stats-card__week">
+      <span>🔥<small>Mo</small></span>
+      <span>🔥<small>Di</small></span>
+      <span>🔥<small>Mi</small></span>
+      <span>🔥<small>Do</small></span>
+      <span>🔥<small>Fr</small></span>
+      <span>🔥<small>Sa</small></span>
+      <span>○<small>So</small></span>
+    </div>
+
+  </article>
+
+  <article
+    class="stats-card stats-card--contribution"
+    data-testid="contribution-card">
+
+    <h2>Dein Beitrag</h2>
+
+    <p class="stats-card__intro">
+      Du hast bereits
+    </p>
+
+    <p
+      class="stats-card__value"
+      data-testid="co2-value">
+      {{ homeData.savedCo2 }} kg
+    </p>
+
+    <p class="stats-card__label">
+      CO₂ eingespart.
+    </p>
+
+    <!-- <div class="stats-card__illustration">
+      NACHHALTIGES BILD
+    </div> -->
+
+  </article>
+
+</section>

@@ -1,0 +1,43 @@
+<article class="challenge-card">
+
+  <div class="challenge-card__icon">
+    <img
+      [src]="challenge().icon"
+      [alt]="challenge().title"
+      loading="lazy">
+  </div>
+
+  <h3 class="challenge-card__title">
+    {{ challenge().title }}
+  </h3>
+
+  <p class="challenge-card__description">
+    {{ challenge().description }}
+  </p>
+
+  <div class="challenge-card__progress">
+
+    <div class="challenge-card__progress-bar">
+      <div
+        class="challenge-card__progress-fill"
+        [style.width.%]="(challenge().progress / challenge().goal) * 100">
+      </div>
+    </div>
+
+    <span class="challenge-card__progress-text">
+      {{ challenge().progress }} / {{ challenge().goal }}
+    </span>
+
+  </div>
+
+  <div class="challenge-card__reward">
+
+    <img
+      src="assets/icons/fries.svg"
+      alt="PommesPoints">
+
+    <span>+{{ challenge().reward }} PP</span>
+
+  </div>
+
+</article>

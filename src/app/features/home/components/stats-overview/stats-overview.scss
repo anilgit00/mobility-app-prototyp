@@ -1,0 +1,269 @@
+:host {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+.stats-overview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(9px, 2.2vw, 14px);
+
+  width: 100%;
+  min-width: 0;
+  margin-top: clamp(18px, 3.5vw, 24px);
+}
+
+.stats-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  min-height: clamp(158px, 37vw, 194px);
+  padding: clamp(12px, 2.6vw, 17px);
+
+  background: var(--color-surface);
+
+  border: 1px solid rgba(232, 232, 232, 0.72);
+  border-radius: clamp(17px, 3.8vw, 22px);
+  box-shadow: var(--shadow-card);
+
+  overflow: hidden;
+}
+
+.stats-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.stats-card__header h2,
+.stats-card h2 {
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-size: clamp(0.82rem, 2.5vw, 1rem);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.stats-card__badge {
+  flex-shrink: 0;
+
+  font-size: clamp(1.45rem, 5vw, 2rem);
+  line-height: 1;
+}
+
+.stats-card__intro,
+.stats-card__label {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: clamp(0.68rem, 2vw, 0.82rem);
+  line-height: 1.2;
+}
+
+.stats-card__intro {
+  margin-top: 4px;
+}
+
+.stats-card__value {
+  margin: clamp(7px, 1.5vw, 10px) 0 3px;
+
+  color: var(--color-text);
+
+  font-size: clamp(2rem, 8.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+.stats-card__week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  align-items: end;
+  gap: 2px;
+
+  width: 100%;
+  margin-top: auto;
+  padding-top: clamp(8px, 2vw, 12px);
+}
+
+.stats-card__week span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+
+  min-width: 0;
+
+  font-size: clamp(0.82rem, 2.6vw, 1rem); // Flammen größer
+  line-height: 1;
+}
+
+.stats-card__week small {
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-size: clamp(0.64rem, 2vw, 0.78rem); // Wochentage größer
+  font-weight: 500;
+  line-height: 1;
+}
+
+.stats-card__illustration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: clamp(48px, 13vw, 68px);
+  margin-top: auto;
+
+  color: #999999;
+  background: rgba(245, 247, 249, 0.42);
+
+  border: 2px dashed #d6d6d6;
+  border-radius: clamp(10px, 2.6vw, 14px);
+
+  font-size: clamp(0.62rem, 1.8vw, 0.76rem);
+  text-align: center;
+}
+
+/* Beitrag kompakter halten */
+
+.stats-card--contribution .stats-card__value {
+  margin-top: 7px;
+
+  font-size: clamp(1.85rem, 7.8vw, 2.55rem);
+  white-space: nowrap;
+}
+
+.stats-card--contribution .stats-card__label {
+  margin-top: 1px;
+}
+
+/* Kleine Smartphones */
+
+@media (max-width: 390px) {
+  .stats-overview {
+    gap: 8px;
+    margin-top: 17px;
+  }
+
+  .stats-card {
+    min-height: 154px;
+    padding: 11px;
+    border-radius: 17px;
+  }
+
+  .stats-card__header h2,
+  .stats-card h2 {
+    font-size: 0.8rem;
+  }
+
+  .stats-card__badge {
+    font-size: 1.4rem;
+  }
+
+  .stats-card__value {
+    font-size: 1.95rem;
+  }
+
+  .stats-card--contribution .stats-card__value {
+    font-size: 1.78rem;
+  }
+
+  .stats-card__intro,
+  .stats-card__label {
+    font-size: 0.66rem;
+  }
+
+  .stats-card__week {
+    padding-top: 7px;
+  }
+
+  .stats-card__week span {
+    font-size: 0.6rem;
+  }
+
+  .stats-card__week small {
+    font-size: 0.48rem;
+  }
+
+  .stats-card__illustration {
+    height: 47px;
+    font-size: 0.59rem;
+  }
+}
+
+/* Sehr schmale Smartphones */
+
+@media (max-width: 350px) {
+  .stats-overview {
+    gap: 6px;
+  }
+
+  .stats-card {
+    min-height: 148px;
+    padding: 9px;
+  }
+
+  .stats-card__header h2,
+  .stats-card h2 {
+    font-size: 0.73rem;
+  }
+
+  .stats-card__badge {
+    font-size: 1.28rem;
+  }
+
+  .stats-card__value {
+    font-size: 1.75rem;
+  }
+
+  .stats-card--contribution .stats-card__value {
+    font-size: 1.58rem;
+  }
+
+  .stats-card__intro,
+  .stats-card__label {
+    font-size: 0.61rem;
+  }
+
+  .stats-card__week small {
+    font-size: 0.45rem;
+  }
+}
+
+/* Tablets */
+
+@media (min-width: 768px) {
+  .stats-overview {
+    gap: clamp(14px, 2vw, 20px);
+    margin-top: 26px;
+  }
+
+  .stats-card {
+    min-height: 205px;
+    padding: clamp(17px, 2.5vw, 23px);
+  }
+
+  .stats-card__illustration {
+    height: 78px;
+  }
+}
+
+/* Größere Tablets */
+
+@media (min-width: 1024px) {
+  .stats-overview {
+    max-width: 920px;
+    margin-inline: auto;
+  }
+}

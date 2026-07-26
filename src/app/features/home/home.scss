@@ -1,0 +1,34 @@
+.home {
+  width: 100%;
+  min-width: 0;
+  min-height: 100dvh;
+
+  padding:
+    clamp(16px, 4vw, 24px)
+    clamp(16px, 4vw, 24px)
+    calc(112px + env(safe-area-inset-bottom));
+
+  background: var(--color-background);
+}
+
+/* Sehr kleine Smartphones */
+
+@media (max-width: 350px) {
+  .home {
+    padding:
+      14px
+      14px
+      calc(104px + env(safe-area-inset-bottom));
+  }
+}
+
+/* Tablets */
+
+@media (min-width: 768px) {
+  .home {
+    padding:
+      clamp(24px, 4vw, 40px)
+      clamp(24px, 5vw, 48px)
+      calc(124px + env(safe-area-inset-bottom));
+  }
+}

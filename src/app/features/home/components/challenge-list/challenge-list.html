@@ -1,0 +1,33 @@
+<section class="challenge-list">
+
+  <div class="challenge-list__header">
+
+    <h2 data-testid="challenge-title">
+      Aktive Challenges
+    </h2>
+
+    <button
+      type="button"
+      class="challenge-list__show-all"
+      data-testid="show-all">
+
+      Alle anzeigen
+
+    </button>
+
+  </div>
+
+  <div class="challenge-list__cards">
+
+    @for (challenge of challenges; track challenge.id) {
+
+      <app-challenge-card
+        [challenge]="challenge"
+        data-testid="challenge-card">
+      </app-challenge-card>
+
+    }
+
+  </div>
+
+</section>

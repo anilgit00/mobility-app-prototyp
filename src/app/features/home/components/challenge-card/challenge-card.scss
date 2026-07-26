@@ -1,0 +1,257 @@
+:host {
+  display: block;
+  height: 100%;
+  min-width: 0;
+}
+
+.challenge-card {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(6px, 1.4vw, 9px);
+
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  min-height: clamp(174px, 41vw, 212px);
+  padding: clamp(11px, 2.4vw, 16px);
+
+  background: var(--color-surface);
+
+  border: 1px solid rgba(232, 232, 232, 0.72);
+  border-radius: clamp(16px, 3.5vw, 20px);
+  box-shadow: var(--shadow-card);
+
+  overflow: hidden;
+}
+
+.challenge-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: clamp(34px, 9vw, 46px);
+  height: clamp(34px, 9vw, 46px);
+
+  background: rgba(103, 184, 15, 0.1);
+  border-radius: 50%;
+
+  line-height: 1;
+}
+
+.challenge-card__icon img {
+  display: block;
+
+  width: clamp(20px, 5vw, 28px);
+  height: clamp(20px, 5vw, 28px);
+  max-width: 100%;
+  max-height: 100%;
+
+  object-fit: contain;
+}
+
+.challenge-card__title {
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-size: clamp(0.78rem, 2.4vw, 0.95rem);
+  font-weight: 700;
+  line-height: 1.15;
+
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.challenge-card__description {
+  min-height: 2.35em;
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: clamp(0.68rem, 2vw, 0.82rem);
+  font-weight: 400;
+  line-height: 1.2;
+
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.challenge-card__progress {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+
+  width: 100%;
+  min-width: 0;
+  margin-top: clamp(7px, 1.8vw, 12px);
+}
+
+.challenge-card__progress-bar {
+  width: 100%;
+  height: clamp(5px, 1.3vw, 7px);
+
+  overflow: hidden;
+
+  background: #e5e7eb;
+  border-radius: 999px;
+}
+
+.challenge-card__progress-fill {
+  height: 100%;
+
+  background: var(--color-primary);
+  border-radius: inherit;
+}
+
+.challenge-card__progress-text {
+  display: block;
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-size: clamp(0.64rem, 1.8vw, 0.76rem);
+  font-weight: 500;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.challenge-card__reward {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  min-width: 0;
+  margin-top: clamp(5px, 1.3vw, 8px);
+
+  color: var(--color-text);
+
+  font-size: clamp(0.7rem, 2vw, 0.84rem);
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.challenge-card__reward img {
+  display: block;
+  flex: 0 0 clamp(14px, 3.8vw, 18px);
+
+  width: clamp(14px, 3.8vw, 18px);
+  height: clamp(14px, 3.8vw, 18px);
+  max-width: clamp(14px, 3.8vw, 18px);
+  max-height: clamp(14px, 3.8vw, 18px);
+
+  object-fit: contain;
+}
+
+.challenge-card__reward span {
+  min-width: 0;
+}
+
+@media (max-width: 390px) {
+  .challenge-card {
+    gap: 6px;
+    min-height: 170px;
+    padding: 10px;
+    border-radius: 16px;
+  }
+
+  .challenge-card__icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .challenge-card__icon img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .challenge-card__title {
+    font-size: 0.76rem;
+  }
+
+  .challenge-card__description {
+    min-height: 2.3em;
+    font-size: 0.66rem;
+  }
+
+  .challenge-card__progress {
+    margin-top: 6px;
+  }
+
+  .challenge-card__progress-text {
+    font-size: 0.62rem;
+  }
+
+  .challenge-card__reward {
+    gap: 4px;
+    margin-top: 4px;
+    font-size: 0.68rem;
+  }
+
+  .challenge-card__reward img {
+    flex-basis: 15px;
+
+    width: 15px;
+    height: 15px;
+    max-width: 15px;
+    max-height: 15px;
+  }
+}
+
+@media (max-width: 350px) {
+  .challenge-card {
+    min-height: 164px;
+    padding: 9px;
+  }
+
+  .challenge-card__icon {
+    width: 31px;
+    height: 31px;
+  }
+
+  .challenge-card__icon img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .challenge-card__title {
+    font-size: 0.7rem;
+  }
+
+  .challenge-card__description {
+    font-size: 0.61rem;
+  }
+
+  .challenge-card__progress-text {
+    font-size: 0.58rem;
+  }
+
+  .challenge-card__reward {
+    font-size: 0.64rem;
+  }
+
+  .challenge-card__reward img {
+    flex-basis: 14px;
+
+    width: 14px;
+    height: 14px;
+    max-width: 14px;
+    max-height: 14px;
+  }
+}
+
+@media (min-width: 768px) {
+  .challenge-card {
+    min-height: 218px;
+    padding: clamp(16px, 2.2vw, 21px);
+  }
+
+  .challenge-card__reward img {
+    flex-basis: 18px;
+
+    width: 18px;
+    height: 18px;
+    max-width: 18px;
+    max-height: 18px;
+  }
+}

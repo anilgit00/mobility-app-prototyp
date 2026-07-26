@@ -1,0 +1,98 @@
+<section class="points-summary">
+
+  <div class="points-summary__top">
+
+    <div class="points-summary__information">
+
+      <p
+        class="points-summary__title"
+        data-testid="points-title">
+
+        PommesPoints
+
+        <img
+          class="points-summary__title-icon"
+          src="/assets/icons/fries.svg"
+          alt=""
+          aria-hidden="true">
+
+      </p>
+
+      <h1
+        class="points-summary__value"
+        data-testid="points-value">
+        {{ homeData.points }} PP
+      </h1>
+
+      <p
+        class="points-summary__today"
+        data-testid="today-points">
+        +{{ homeData.todayPoints }} heute verdient ↗
+      </p>
+
+    </div>
+
+    <div
+      class="points-summary__mascot"
+      data-testid="mascot">
+
+      <img
+        src="/assets/images/mascot.png"
+        alt="Pommes-Maskottchen auf einem Roller">
+
+    </div>
+
+  </div>
+
+  <div class="points-summary__divider"></div>
+
+  <div class="points-summary__bottom">
+
+    <div class="points-summary__level-container">
+
+      <div class="points-summary__level-badge">
+        {{ homeData.level }}
+      </div>
+
+      <div class="points-summary__xp">
+
+        <p
+          class="points-summary__level"
+          data-testid="level">
+          Semester-Level {{ homeData.level }}
+        </p>
+
+        <div
+          class="points-summary__progress"
+          data-testid="xp-progress">
+
+          <div class="points-summary__progress-bar">
+            <div class="points-summary__progress-fill"></div>
+          </div>
+
+          <p class="points-summary__xp-text">
+            {{ homeData.currentXp }} / {{ homeData.requiredXp }} XP
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <button
+      type="button"
+      class="points-summary__reward"
+      data-testid="reward-button"
+      aria-label="Belohnungen öffnen">
+
+      <img
+        src="/assets/icons/gift.svg"
+        alt=""
+        aria-hidden="true">
+
+    </button>
+
+  </div>
+
+</section>
